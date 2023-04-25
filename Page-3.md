@@ -1,8 +1,20 @@
 Welcome to the Teflon-coating- wiki!
-|Sl. No| Electronic components| Mechanical components| Mechanism/Principle| Links |
-|------|----------------------|----------------------|--------------------|-------|
-|1.|Stepper motor| Conveyer belt|When kept in a magnetic field, a current-carrying conductor gains torque and develops a tendency to move. In short, when electric fields and magnetic fields interact, a mechanical force arises. This is the principle on which the DC motors work| https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=0CAQQw7AJahcKEwjA3KCPxbL-AhUAAAAAHQAAAAAQAw&url=https%3A%2F%2Fbyjus.com%2Fphysics%2Fdc-motor%2F&psig=AOvVaw1_KB4z5kr9JTVG9w00T8vz&ust=1681876705537400|
-|2.|Control panel| Spray gun or dip tank| Conveyer belt mechanism|https://www.market-prospects.com/articles/working-principle-of-coating-machine|
-|3.|Circuit board and switches| Ventilation system|  |https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwifoebxyLL-AhWbRmwGHQs8Cv0QFnoECBEQAw&url=https%3A%2F%2Fstudentlesson.com%2Fworking-principle-of-rolling-and-its-processes%2F&usg=AOvVaw0MD4gsNwpUJQbWUhU8sD-V|
-|4.| Cables                   |Teflon tape|A tough, insoluble polymer used for making non-sticking coatings as for cookware, gaskets, electrical insulators etc|https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjq_KCNx7L-AhX9bmwGHaTmBssQFnoECBkQAQ&url=https%3A%2F%2Fwww.collinsdictionary.com%2Fdictionary%2Fenglish%2Fteflon&usg=AOvVaw3TraRSVmGR2FHHDaVmIsWp|
-|5.|Emergency stopping buttons| Rollers| Emergency stop buttons are wired in series with the control circuit of machinery equipment. When pushing the mushroom head of emergency stop button will break the circuit of machinery equipment and removes power supply.|https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwic-paEyrL-AhUWR2wGHQCnDO8QFnoECBQQAw&url=https%3A%2F%2Fwww.quisure.com%2Fblog%2Ffaq%2Fhow-does-an-emergency-stop-button-work&usg=AOvVaw1d_MJ06I6k-Rx8E65ZGUbz|
+|Sl. No| Mechanical components| Mechanism/Principle| Links |
+|------|----------------------|--------------------|-------|
+| 1.| Teflon | A tough, insoluble polymer used for making non-sticking coatings as for cookware, gaskets, electrical insulators etc. | https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjq_KCNx7L-AhX9bmwGHaTmBssQFnoECBkQAQ&url=https%3A%2F%2Fwww.collinsdictionary.com%2Fdictionary%2Fenglish%2Fteflon&usg=AOvVaw3TraRSVmGR2FHHDaVmIsWp|
+| 2. | Arduino | Arduino consists of both a physical programmable circuit board (often referred to as a micro-controller) and a piece of software, or IDE (Integrated Development Environment) that runs on your computer, used to write and upload computer code to the physical board.|https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjsmLLKybL-AhV2bWwGHYMWCeYQFnoECBgQAw&url=https%3A%2F%2Flearn.sparkfun.com%2Ftutorials%2Fwhat-is-an-arduino%2Fall&usg=AOvVaw3GpkTBaJ2q9Asue0UZUBB_|
+|3.|Stepper motor|When kept in a magnetic field, a current-carrying conductor gains torque and develops a tendency to move. In short, when electric fields and magnetic fields interact, a mechanical force arises. This is the principle on which the DC motors work| https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=0CAQQw7AJahcKEwjA3KCPxbL-AhUAAAAAHQAAAAAQAw&url=https%3A%2F%2Fbyjus.com%2Fphysics%2Fdc-motor%2F&psig=AOvVaw1_KB4z5kr9JTVG9w00T8vz&ust=1681876705537400|
+|4.|Control panel| Conveyor belt mechanism|https://www.market-prospects.com/articles/working-principle-of-coating-machine|
+| 5. | DC Motor| When kept in a magnetic field, a current-carrying conductor gains torque and develops a tendency to move. In short, when electric fields and magnetic fields interact, a mechanical force arises. This is the principle on which the DC motors work.| https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=0CAQQw7AJahcKEwjA3KCPxbL-AhUAAAAAHQAAAAAQAw&url=https%3A%2F%2Fbyjus.com%2Fphysics%2Fdc-motor%2F&psig=AOvVaw1_KB4z5kr9JTVG9w00T8vz&ust=1681876705537400|
+| 6. | Rollers | The metal is compressed by the rollers while simultaneously shifting it forward due to the friction at the roller interfaces. As soon as the work-piece passes through rollers, the operation is fully done. That is, the thickness of the work decreases while the length and width increases.|https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwifoebxyLL-AhWbRmwGHQs8Cv0QFnoECBEQAw&url=https%3A%2F%2Fstudentlesson.com%2Fworking-principle-of-rolling-and-its-processes%2F&usg=AOvVaw0MD4gsNwpUJQbWUhU8sD-V|
+|7.|  Conductive Adhesives|Conductive adhesives are used to bond electrical components together and allow electrical current to flow through them.|
+|8.|Crimping Tools | Crimping tools attach connectors to the cable after Teflon coating has been applied.|https://youtu.be/ZneBhLVsodA|
+|9.| Teflon Tape |Teflon tape is wrapped around the cable before Teflon coating is applied, providing additional insulation and protection.|
+
+
+
+
+
+
+
+
