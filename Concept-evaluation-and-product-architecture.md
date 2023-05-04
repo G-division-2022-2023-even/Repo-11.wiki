@@ -46,7 +46,7 @@
 
 
 
-# 5.5 Interaction betweeen subsystems 
+# 5.5 Interaction between subsystems 
 
 
 
