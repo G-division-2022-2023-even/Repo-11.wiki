@@ -1,13 +1,4 @@
-## Task 1:Assign weights to the objectives
-
-|Objectives|Weights|
-|----------|-------|
-|Coating teflon on multiple wires| 8 |
-|Storage of tape| 7|
-|Semi-automatic|6|
-|Power backup|4|
-
-## Task 2:Pugh Chart
+# Pugh Chart
 
 |Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
 |-----------------|-------|--------|--------|--------|--------|
@@ -20,7 +11,22 @@
 |Score(-)||-4||-17|-6|
 |Total||10||-17|2|
 
-## Task 3:Justification for scores given
+# 5.1 Justification for scores given
 |Design No.|Objective|Score Allocated|Justification for the score|
 |----------|---------|---------------|---------------------------|
-|1
+|1| Coating teflon on multiple wires|
+| | Storage of tape |
+| | Semi-automatic |
+||Power backup|
+|2| Coating teflon on multiple wires|
+||Storage of tape|
+||Semi-automatic |
+|| Power backup|
+|3| Coating teflon on multiple wires |
+||Storage of tape|
+||Semi-automatic|
+||Power backup|
+|4| Coating teflon on multiple wires|
+||Storage of tape|
+||Semi-automatic|
+||Power backup|
