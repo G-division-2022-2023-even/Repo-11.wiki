@@ -1,4 +1,4 @@
-#  Adaptor selection:
+## Adaptor selection:
 Power value=2*5*1.2=12V
 
 From the power value calculations, we can clearly use a 12V(1-2A) adaptor to run the motors.
